@@ -1,1 +1,1 @@
-[[/qrforms/img/pantallas-qrforms.svg]]
+![](https://github.com/theuaniyo/qrforms/blob/master/img/pantallas-qrforms.svg)

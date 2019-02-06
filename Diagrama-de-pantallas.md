@@ -1,0 +1,1 @@
+![](         qrforms/img/pantallas-qrforms.svg       )

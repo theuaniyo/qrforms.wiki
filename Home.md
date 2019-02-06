@@ -1,0 +1,3 @@
+Este es un proyecto creado para la asignatura de Desarrollo de Interfaces de 2º CFGS de Desarrollo de Aplicaciones Multiplataforma, del IES Francisco de los Ríos.
+
+Esta aplicación se ha pensado para hacer más rápidos trámites en los que haya que rellenar formularios. El usuario recibirá un formulario, ya sea que se lo envíen o que lo escanee mediante un código QR, y éste lo rellenará en la aplicación. El formulario quedará almacenado en la base de datos y cuando el usuario lo seleccione en la aplicación se generará un código QR con la información necesaria para recuperar los datos de éste de la base de datos. También se dispone de un "QR ID", que no es otra cosa que información personal general del usuario (nombre, apellidos, DNI, etc...).

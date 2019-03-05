@@ -1,0 +1,1 @@
+[Al plan de pruebas](https://github.com/theuaniyo/qrforms/blob/master/plan-de-pruebas/Plan%20de%20pruebas_QRForms.pdf)

@@ -1,0 +1,1 @@
+[A la guía de usuario](https://github.com/theuaniyo/qrforms/blob/master/Guia%20Usuario%20QR%20Forms.pdf)
